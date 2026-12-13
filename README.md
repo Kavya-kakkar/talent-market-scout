@@ -66,8 +66,22 @@ Talent-market-scout/
 │   ├── package.json
 │   ├── tsconfig.json
 │   └── vite.config.js
+├── .env.example
 ├── .gitignore
-└── README.md
+├── README.md
+└── samples/
+    ├── README.md
+    ├── run_1_clear_request/
+    │   ├── market_brief.json
+    │   ├── market_brief.md
+    │   ├── request.json
+    │   └── run_status.json
+    └── run_2_ambiguous_request/
+        ├── clarification.json
+        ├── market_brief.json
+        ├── market_brief.md
+        ├── request.json
+        └── run_status.json
 ```
 
 ## Architecture & LangGraph Workflow
@@ -83,6 +97,8 @@ Talent-market-scout/
 9. **`generate_brief`**: Synthesizes `MarketBrief` via Pydantic structured output and stores both JSON and rendered Markdown.
 
 ## Environment Variables
+
+A combined template is also provided at the repository root (`.env.example`).
 
 ### Backend (`backend/.env`)
 
@@ -138,6 +154,13 @@ Run the backend unit and integration test suite:
 ```bash
 python -m pytest backend/tests -v
 ```
+
+## Sample Runs (`samples/`)
+
+The `samples/` directory contains 2 captured end-to-end LangGraph runs against live Adzuna and OpenAI responses:
+
+- **`samples/run_1_clear_request/`**: Clear brief (`Data Analyst, Bangalore`) that skips clarification and exports `market_brief.json` and `market_brief.md`.
+- **`samples/run_2_ambiguous_request/`**: Ambiguous brief (`Engineer, Texas`) that pauses on `interrupt()`, records the 2 clarifying questions and answers in `clarification.json`, resumes the same `thread_id`, and exports `market_brief.json` and `market_brief.md`.
 
 ## API Endpoints
 

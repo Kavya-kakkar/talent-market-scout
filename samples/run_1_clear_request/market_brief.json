@@ -1,0 +1,276 @@
+{
+  "report_id": "rep_4d8cff3a17",
+  "thread_id": "thr_da4ceac27adf",
+  "created_at": "2026-12-13T12:29:31.134763+00:00",
+  "job_role": "Data Analyst",
+  "location": "Bangalore",
+  "seniority": "Mid-Level",
+  "work_arrangement": "Hybrid",
+  "currency": "INR",
+  "total_relevant_postings": 46,
+  "unique_employers_count": 45,
+  "salary_stats": {
+    "currency": "INR",
+    "period": "annual",
+    "disclosed_count": 27,
+    "total_postings": 46,
+    "disclosure_pct": 58.7,
+    "min_salary": 100000.0,
+    "p25_salary": 700000.0,
+    "median_salary": 950000.0,
+    "p75_salary": 1425000.0,
+    "max_salary": 2000000.0,
+    "confidence": "High",
+    "confidence_reason": "Derived from 27 verified postings with disclosed compensation (58.7% disclosure rate; threshold >=25 postings and >=30%).",
+    "predicted_excluded_count": 0,
+    "fx_conversion_applied": false,
+    "source_currencies": [
+      "INR"
+    ]
+  },
+  "hiring_outlook": "Favourable",
+  "hiring_outlook_rationale": "Healthy posting volume relative to employer competition indicates a balanced talent acquisition market.",
+  "hiring_outlook_evidence": "46 active roles across 45 unique employers (6.5% added in the last 7 days).",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": "SQL",
+      "posting_count": 11,
+      "share_pct": 23.9,
+      "category": "Data"
+    },
+    {
+      "rank": 2,
+      "skill": "Python",
+      "posting_count": 7,
+      "share_pct": 15.2,
+      "category": "Programming"
+    },
+    {
+      "rank": 3,
+      "skill": "Excel",
+      "posting_count": 4,
+      "share_pct": 8.7,
+      "category": "Analytics"
+    },
+    {
+      "rank": 4,
+      "skill": "ETL / ELT",
+      "posting_count": 3,
+      "share_pct": 6.5,
+      "category": "Data"
+    },
+    {
+      "rank": 5,
+      "skill": "BigQuery",
+      "posting_count": 2,
+      "share_pct": 4.3,
+      "category": "Data"
+    },
+    {
+      "rank": 6,
+      "skill": "Data Visualization",
+      "posting_count": 2,
+      "share_pct": 4.3,
+      "category": "Analytics"
+    },
+    {
+      "rank": 7,
+      "skill": "NumPy",
+      "posting_count": 2,
+      "share_pct": 4.3,
+      "category": "Data"
+    },
+    {
+      "rank": 8,
+      "skill": "Pandas",
+      "posting_count": 2,
+      "share_pct": 4.3,
+      "category": "Data"
+    },
+    {
+      "rank": 9,
+      "skill": "R",
+      "posting_count": 2,
+      "share_pct": 4.3,
+      "category": "Programming"
+    },
+    {
+      "rank": 10,
+      "skill": "Tableau",
+      "posting_count": 2,
+      "share_pct": 4.3,
+      "category": "Analytics"
+    },
+    {
+      "rank": 11,
+      "skill": "Apache Spark",
+      "posting_count": 1,
+      "share_pct": 2.2,
+      "category": "Data"
+    },
+    {
+      "rank": 12,
+      "skill": "Azure",
+      "posting_count": 1,
+      "share_pct": 2.2,
+      "category": "Cloud"
+    },
+    {
+      "rank": 13,
+      "skill": "Data Modeling",
+      "posting_count": 1,
+      "share_pct": 2.2,
+      "category": "Data"
+    },
+    {
+      "rank": 14,
+      "skill": "PostgreSQL",
+      "posting_count": 1,
+      "share_pct": 2.2,
+      "category": "Data"
+    },
+    {
+      "rank": 15,
+      "skill": "Power BI",
+      "posting_count": 1,
+      "share_pct": 2.2,
+      "category": "Analytics"
+    }
+  ],
+  "top_employers": [
+    {
+      "company": "Multi Recruit",
+      "posting_count": 2,
+      "avg_disclosed_salary": 1175000.0,
+      "currency": "INR"
+    },
+    {
+      "company": "Amagi Media Labs",
+      "posting_count": 1,
+      "avg_disclosed_salary": 1500000.0,
+      "currency": "INR"
+    },
+    {
+      "company": "Amazon",
+      "posting_count": 1,
+      "avg_disclosed_salary": 800000.0,
+      "currency": "INR"
+    },
+    {
+      "company": "Amicus India",
+      "posting_count": 1,
+      "avg_disclosed_salary": null,
+      "currency": "INR"
+    },
+    {
+      "company": "Amicus Therapeutics",
+      "posting_count": 1,
+      "avg_disclosed_salary": null,
+      "currency": "INR"
+    },
+    {
+      "company": "Awign",
+      "posting_count": 1,
+      "avg_disclosed_salary": 550000.0,
+      "currency": "INR"
+    },
+    {
+      "company": "BitClass",
+      "posting_count": 1,
+      "avg_disclosed_salary": 1600000.0,
+      "currency": "INR"
+    },
+    {
+      "company": "CIEL HR Services",
+      "posting_count": 1,
+      "avg_disclosed_salary": 1500000.0,
+      "currency": "INR"
+    }
+  ],
+  "recency_distribution": [
+    {
+      "label": "30d ago",
+      "count": 41,
+      "share_pct": 89.1
+    },
+    {
+      "label": "21d ago",
+      "count": 0,
+      "share_pct": 0.0
+    },
+    {
+      "label": "14d ago",
+      "count": 2,
+      "share_pct": 4.3
+    },
+    {
+      "label": "Last 7d",
+      "count": 3,
+      "share_pct": 6.5
+    }
+  ],
+  "recent_7d_pct": 6.5,
+  "strategy": {
+    "executive_summary": "Analyzed 46 deduplicated Data Analyst postings across 45 employers in Bangalore. Market conditions are favourable, with top demand centered on SQL, Python, Excel, ETL / ELT, BigQuery.",
+    "recommended_job_title": "Data Analyst (Mid-Level)",
+    "recommended_salary_band": "INR 700,000 - 1,425,000 / yr",
+    "top_skills_to_emphasize": [
+      "SQL",
+      "Python",
+      "Excel",
+      "ETL / ELT",
+      "BigQuery"
+    ],
+    "jd_priorities": [
+      "Highlight required proficiency in SQL, Python, Excel, ETL / ELT, BigQuery early in the job summary.",
+      "Publish an explicit compensation range upfront to stay competitive with disclosing employers."
+    ],
+    "hiring_observations": "Sample evidence covers 46 postings across 45 employers; salary confidence is High.",
+    "market_insights": [
+      "58.7% of analyzed postings disclosed compensation (27 of 46).",
+      "Top hiring activity comes from Multi Recruit, Amagi Media Labs, Amazon."
+    ],
+    "confidence": "Medium",
+    "confidence_reason": "Grounded in 46 relevant postings across 45 employers and 27 disclosed salary records."
+  },
+  "confidence_evidence": [
+    {
+      "dimension": "Market Volume & Demand",
+      "level": "Medium",
+      "sample_size": 46,
+      "evidence_summary": "Grounded in 46 deduplicated postings across 45 employers (partial evidence threshold >=15 postings and >=5 employers).",
+      "threshold_rule": "High >=50 postings & >=15 employers | Medium >=15 postings & >=5 employers | Low otherwise"
+    },
+    {
+      "dimension": "Salary Benchmark Evidence",
+      "level": "High",
+      "sample_size": 27,
+      "evidence_summary": "Derived from 27 verified postings with disclosed compensation (58.7% disclosure rate; threshold >=25 postings and >=30%).",
+      "threshold_rule": "High >=25 disclosed & >=30% rate | Medium >=10 disclosed & >=15% rate | Low otherwise"
+    },
+    {
+      "dimension": "Skills Frequency Evidence",
+      "level": "Medium",
+      "sample_size": 46,
+      "evidence_summary": "Extracted and normalized across 46 deduplicated postings; each skill counted at most once per posting.",
+      "threshold_rule": "High >=50 postings & >=15 employers | Medium >=15 postings & >=5 employers | Low otherwise"
+    }
+  ],
+  "overall_confidence": "Medium",
+  "run_notes": {
+    "original_request": "Data Analyst, Bangalore (Mid-Level)",
+    "clarified_request": "Data Analyst, Bangalore (Mid-Level, Hybrid)",
+    "clarifications_applied": [],
+    "search_queries_executed": [
+      "Data Analyst @ Bangalore"
+    ],
+    "total_fetched": 50,
+    "duplicates_removed": 4,
+    "relevant_postings": 46,
+    "search_retries": 0,
+    "data_source": "Adzuna Jobs API",
+    "limitations": [],
+    "api_errors": []
+  }
+}

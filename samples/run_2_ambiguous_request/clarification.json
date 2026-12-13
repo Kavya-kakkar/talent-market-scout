@@ -1,0 +1,73 @@
+{
+  "thread_id": "thr_2dc0db267f10",
+  "status_at_pause": "awaiting_clarification",
+  "clarification_payload": {
+    "thread_id": "thr_2dc0db267f10",
+    "original_request": "Engineer, Texas",
+    "reason": "The hiring brief uses a broad role title or state/country-wide location that needs narrowing before querying live job boards.",
+    "questions": [
+      {
+        "id": "clarify_role",
+        "question": "What specific type of engineer are you looking to hire?",
+        "field_name": "job_role",
+        "required": true,
+        "options": [
+          {
+            "label": "Software Engineer",
+            "value": "Software Engineer"
+          },
+          {
+            "label": "Civil Engineer",
+            "value": "Civil Engineer"
+          },
+          {
+            "label": "Mechanical Engineer",
+            "value": "Mechanical Engineer"
+          },
+          {
+            "label": "Electrical Engineer",
+            "value": "Electrical Engineer"
+          },
+          {
+            "label": "Data Engineer",
+            "value": "Data Engineer"
+          }
+        ],
+        "allow_custom_input": true
+      },
+      {
+        "id": "clarify_location",
+        "question": "Which specific city or metro area in Texas should we target?",
+        "field_name": "location",
+        "required": true,
+        "options": [
+          {
+            "label": "Austin, TX",
+            "value": "Austin, TX"
+          },
+          {
+            "label": "Dallas, TX",
+            "value": "Dallas, TX"
+          },
+          {
+            "label": "Houston, TX",
+            "value": "Houston, TX"
+          },
+          {
+            "label": "San Antonio, TX",
+            "value": "San Antonio, TX"
+          },
+          {
+            "label": "Remote across Texas",
+            "value": "Texas (Remote)"
+          }
+        ],
+        "allow_custom_input": true
+      }
+    ]
+  },
+  "submitted_answers": {
+    "clarify_role": "Software Engineer",
+    "clarify_location": "Austin, TX"
+  }
+}

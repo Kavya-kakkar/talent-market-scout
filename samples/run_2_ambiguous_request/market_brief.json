@@ -1,0 +1,246 @@
+{
+  "report_id": "rep_fdc0536f68",
+  "thread_id": "thr_2dc0db267f10",
+  "created_at": "2026-12-13T12:29:35.020920+00:00",
+  "job_role": "Software Engineer",
+  "location": "Austin, TX",
+  "seniority": "Mid-Level",
+  "work_arrangement": "Any",
+  "currency": "USD",
+  "total_relevant_postings": 48,
+  "unique_employers_count": 32,
+  "salary_stats": {
+    "currency": "USD",
+    "period": "annual",
+    "disclosed_count": 6,
+    "total_postings": 48,
+    "disclosure_pct": 12.5,
+    "min_salary": 97500.0,
+    "p25_salary": 110062.5,
+    "median_salary": 130125.0,
+    "p75_salary": 151875.0,
+    "max_salary": 175000.0,
+    "confidence": "Low",
+    "confidence_reason": "Only 6 postings (12.5%) disclosed compensation; percentiles are directional only (threshold <10 disclosed or <15%).",
+    "predicted_excluded_count": 42,
+    "fx_conversion_applied": false,
+    "source_currencies": [
+      "USD"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_rationale": "Multiple employers are actively hiring for the same target profile, increasing competition for candidates.",
+  "hiring_outlook_evidence": "32 unique companies posted 48 roles, with 41.7% posted within the last 7 days.",
+  "skills": [
+    {
+      "rank": 1,
+      "skill": "Java",
+      "posting_count": 2,
+      "share_pct": 4.2,
+      "category": "Programming"
+    },
+    {
+      "rank": 2,
+      "skill": "dbt",
+      "posting_count": 2,
+      "share_pct": 4.2,
+      "category": "Data"
+    },
+    {
+      "rank": 3,
+      "skill": "C++",
+      "posting_count": 1,
+      "share_pct": 2.1,
+      "category": "Programming"
+    },
+    {
+      "rank": 4,
+      "skill": "CI/CD",
+      "posting_count": 1,
+      "share_pct": 2.1,
+      "category": "Infrastructure"
+    },
+    {
+      "rank": 5,
+      "skill": "GraphQL",
+      "posting_count": 1,
+      "share_pct": 2.1,
+      "category": "Backend"
+    },
+    {
+      "rank": 6,
+      "skill": "JavaScript",
+      "posting_count": 1,
+      "share_pct": 2.1,
+      "category": "Programming"
+    },
+    {
+      "rank": 7,
+      "skill": "Machine Learning",
+      "posting_count": 1,
+      "share_pct": 2.1,
+      "category": "AI / ML"
+    },
+    {
+      "rank": 8,
+      "skill": "Python",
+      "posting_count": 1,
+      "share_pct": 2.1,
+      "category": "Programming"
+    },
+    {
+      "rank": 9,
+      "skill": "React",
+      "posting_count": 1,
+      "share_pct": 2.1,
+      "category": "Frontend"
+    },
+    {
+      "rank": 10,
+      "skill": "TypeScript",
+      "posting_count": 1,
+      "share_pct": 2.1,
+      "category": "Programming"
+    }
+  ],
+  "top_employers": [
+    {
+      "company": "Elastic",
+      "posting_count": 12,
+      "avg_disclosed_salary": null,
+      "currency": "USD"
+    },
+    {
+      "company": "Procore",
+      "posting_count": 3,
+      "avg_disclosed_salary": null,
+      "currency": "USD"
+    },
+    {
+      "company": "Charles Schwab",
+      "posting_count": 2,
+      "avg_disclosed_salary": null,
+      "currency": "USD"
+    },
+    {
+      "company": "Housecall Pro",
+      "posting_count": 2,
+      "avg_disclosed_salary": null,
+      "currency": "USD"
+    },
+    {
+      "company": "dbt Labs",
+      "posting_count": 2,
+      "avg_disclosed_salary": null,
+      "currency": "USD"
+    },
+    {
+      "company": "Asure Software",
+      "posting_count": 1,
+      "avg_disclosed_salary": 110000.0,
+      "currency": "USD"
+    },
+    {
+      "company": "CDK Global",
+      "posting_count": 1,
+      "avg_disclosed_salary": null,
+      "currency": "USD"
+    },
+    {
+      "company": "Craftbridge Digital",
+      "posting_count": 1,
+      "avg_disclosed_salary": null,
+      "currency": "USD"
+    }
+  ],
+  "recency_distribution": [
+    {
+      "label": "30d ago",
+      "count": 20,
+      "share_pct": 41.7
+    },
+    {
+      "label": "21d ago",
+      "count": 2,
+      "share_pct": 4.2
+    },
+    {
+      "label": "14d ago",
+      "count": 6,
+      "share_pct": 12.5
+    },
+    {
+      "label": "Last 7d",
+      "count": 20,
+      "share_pct": 41.7
+    }
+  ],
+  "recent_7d_pct": 41.7,
+  "strategy": {
+    "executive_summary": "Analyzed 48 deduplicated Software Engineer postings across 32 employers in Austin, TX. Market conditions are competitive, with top demand centered on Java, dbt, C++, CI/CD, GraphQL.",
+    "recommended_job_title": "Software Engineer (Mid-Level)",
+    "recommended_salary_band": "USD 110,062 - 151,875 / yr",
+    "top_skills_to_emphasize": [
+      "Java",
+      "dbt",
+      "C++",
+      "CI/CD",
+      "GraphQL"
+    ],
+    "jd_priorities": [
+      "Highlight required proficiency in Java, dbt, C++, CI/CD, GraphQL early in the job summary.",
+      "Clarify compensation structure and total rewards during recruiter outreach given low public salary disclosure."
+    ],
+    "hiring_observations": "Sample evidence covers 48 postings across 32 employers; salary confidence is Low.",
+    "market_insights": [
+      "12.5% of analyzed postings disclosed compensation (6 of 48).",
+      "Top hiring activity comes from Elastic, Procore, Charles Schwab."
+    ],
+    "confidence": "Medium",
+    "confidence_reason": "Grounded in 48 relevant postings across 32 employers and 6 disclosed salary records."
+  },
+  "confidence_evidence": [
+    {
+      "dimension": "Market Volume & Demand",
+      "level": "Medium",
+      "sample_size": 48,
+      "evidence_summary": "Grounded in 48 deduplicated postings across 32 employers (partial evidence threshold >=15 postings and >=5 employers).",
+      "threshold_rule": "High >=50 postings & >=15 employers | Medium >=15 postings & >=5 employers | Low otherwise"
+    },
+    {
+      "dimension": "Salary Benchmark Evidence",
+      "level": "Low",
+      "sample_size": 6,
+      "evidence_summary": "Only 6 postings (12.5%) disclosed compensation; percentiles are directional only (threshold <10 disclosed or <15%).",
+      "threshold_rule": "High >=25 disclosed & >=30% rate | Medium >=10 disclosed & >=15% rate | Low otherwise"
+    },
+    {
+      "dimension": "Skills Frequency Evidence",
+      "level": "Medium",
+      "sample_size": 48,
+      "evidence_summary": "Extracted and normalized across 48 deduplicated postings; each skill counted at most once per posting.",
+      "threshold_rule": "High >=50 postings & >=15 employers | Medium >=15 postings & >=5 employers | Low otherwise"
+    }
+  ],
+  "overall_confidence": "Medium",
+  "run_notes": {
+    "original_request": "Engineer, Texas (Mid-Level)",
+    "clarified_request": "Software Engineer, Austin, TX (Mid-Level, Any)",
+    "clarifications_applied": [
+      "job_role=Software Engineer",
+      "location=Austin, TX"
+    ],
+    "search_queries_executed": [
+      "Software Engineer @ Austin"
+    ],
+    "total_fetched": 50,
+    "duplicates_removed": 2,
+    "relevant_postings": 48,
+    "search_retries": 0,
+    "data_source": "Adzuna Jobs API",
+    "limitations": [
+      "Excluded 42 postings with algorithmic/predicted salaries from observed compensation bands."
+    ],
+    "api_errors": []
+  }
+}

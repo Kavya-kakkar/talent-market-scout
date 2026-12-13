@@ -1,0 +1,134 @@
+{
+  "thread_id": "thr_2dc0db267f10",
+  "status": "completed",
+  "current_stage": "completed",
+  "current_operation": "Research workflow completed.",
+  "request": {
+    "job_role": "Engineer",
+    "location": "Texas",
+    "seniority": "Mid-Level",
+    "work_arrangement": "Any",
+    "employment_type": "Full-time",
+    "currency": "USD",
+    "target_postings": 40,
+    "additional_requirements": ""
+  },
+  "clarified_request": {
+    "job_role": "Software Engineer",
+    "location": "Austin, TX",
+    "seniority": "Mid-Level",
+    "work_arrangement": "Any",
+    "employment_type": "Full-time",
+    "currency": "USD",
+    "target_postings": 40,
+    "additional_requirements": ""
+  },
+  "telemetry": {
+    "total_fetched": 50,
+    "relevant_postings": 48,
+    "duplicates_removed": 2,
+    "search_attempt": 1,
+    "max_attempts": 3,
+    "clarification_status": "resolved",
+    "data_source": "Adzuna Jobs API"
+  },
+  "stages": [
+    {
+      "key": "understanding",
+      "label": "Understanding hiring requirements",
+      "description": "Paused for human clarification, then resumed",
+      "status": "completed"
+    },
+    {
+      "key": "planning",
+      "label": "Planning the job search",
+      "description": "Target market: US · Software Engineer",
+      "status": "completed"
+    },
+    {
+      "key": "fetching",
+      "label": "Fetching job postings",
+      "description": "Fetched 50 raw postings across 1 attempt(s)",
+      "status": "completed"
+    },
+    {
+      "key": "deduplicating",
+      "label": "Removing duplicate postings",
+      "description": "48 unique postings retained (2 duplicates removed)",
+      "status": "completed"
+    },
+    {
+      "key": "broadening",
+      "label": "Expanding the search when necessary",
+      "description": "Primary query yielded sufficient sample",
+      "status": "skipped"
+    },
+    {
+      "key": "analyzing",
+      "label": "Analysing market data",
+      "description": "Analysed 48 postings (Medium confidence)",
+      "status": "completed"
+    },
+    {
+      "key": "generating",
+      "label": "Generating the final market brief",
+      "description": "Market brief compiled and validated",
+      "status": "completed"
+    }
+  ],
+  "activity_log": [
+    {
+      "timestamp": "17:59:35",
+      "title": "Market brief generated",
+      "detail": "Completed intelligence report for Software Engineer · Austin, TX (Medium confidence).",
+      "level": "success"
+    },
+    {
+      "timestamp": "17:59:34",
+      "title": "Market data analysis completed",
+      "detail": "Processed 48 postings (32 employers, 12.5% salary disclosure).",
+      "level": "info"
+    },
+    {
+      "timestamp": "17:59:34",
+      "title": "Deduplication completed",
+      "detail": "Retained 48 relevant unique postings; removed 2 duplicate entries.",
+      "level": "info"
+    },
+    {
+      "timestamp": "17:59:34",
+      "title": "Job postings retrieved",
+      "detail": "Fetched 50 postings across 1 Adzuna API page(s) (Attempt 1 of 3).",
+      "level": "info"
+    },
+    {
+      "timestamp": "17:59:32",
+      "title": "Search plan generated",
+      "detail": "Planned primary query \"Software Engineer\" in \"Austin\" (2 fallback tiers).",
+      "level": "info"
+    },
+    {
+      "timestamp": "17:59:31",
+      "title": "Paused for human clarification → Resumed",
+      "detail": "Resolved 'Engineer, Texas' to Software Engineer · Austin, TX · Mid-Level.",
+      "level": "success"
+    },
+    {
+      "timestamp": "17:59:31",
+      "title": "Clarification required",
+      "detail": "The hiring brief uses a broad role title or state/country-wide location that needs narrowing before querying live job boards.",
+      "level": "warning"
+    },
+    {
+      "timestamp": "17:59:31",
+      "title": "Hiring request received",
+      "detail": "Evaluating Engineer in Texas (Mid-Level, USD).",
+      "level": "info"
+    }
+  ],
+  "clarification": null,
+  "report_id": "rep_fdc0536f68",
+  "error": null,
+  "created_at": "2026-12-13T12:29:31.179108+00:00",
+  "updated_at": "2026-12-13T12:29:35.020920+00:00"
+}

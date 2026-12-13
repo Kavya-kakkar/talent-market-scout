@@ -1,0 +1,128 @@
+{
+  "thread_id": "thr_da4ceac27adf",
+  "status": "completed",
+  "current_stage": "completed",
+  "current_operation": "Research workflow completed.",
+  "request": {
+    "job_role": "Data Analyst",
+    "location": "Bangalore",
+    "seniority": "Mid-Level",
+    "work_arrangement": "Hybrid",
+    "employment_type": "Full-time",
+    "currency": "INR",
+    "target_postings": 40,
+    "additional_requirements": ""
+  },
+  "clarified_request": {
+    "job_role": "Data Analyst",
+    "location": "Bangalore",
+    "seniority": "Mid-Level",
+    "work_arrangement": "Hybrid",
+    "employment_type": "Full-time",
+    "currency": "INR",
+    "target_postings": 40,
+    "additional_requirements": ""
+  },
+  "telemetry": {
+    "total_fetched": 50,
+    "relevant_postings": 46,
+    "duplicates_removed": 4,
+    "search_attempt": 1,
+    "max_attempts": 3,
+    "clarification_status": "not_needed",
+    "data_source": "Adzuna Jobs API"
+  },
+  "stages": [
+    {
+      "key": "understanding",
+      "label": "Understanding hiring requirements",
+      "description": "Hiring brief verified as clear",
+      "status": "completed"
+    },
+    {
+      "key": "planning",
+      "label": "Planning the job search",
+      "description": "Target market: IN · Data Analyst",
+      "status": "completed"
+    },
+    {
+      "key": "fetching",
+      "label": "Fetching job postings",
+      "description": "Fetched 50 raw postings across 1 attempt(s)",
+      "status": "completed"
+    },
+    {
+      "key": "deduplicating",
+      "label": "Removing duplicate postings",
+      "description": "46 unique postings retained (4 duplicates removed)",
+      "status": "completed"
+    },
+    {
+      "key": "broadening",
+      "label": "Expanding the search when necessary",
+      "description": "Primary query yielded sufficient sample",
+      "status": "skipped"
+    },
+    {
+      "key": "analyzing",
+      "label": "Analysing market data",
+      "description": "Analysed 46 postings (Medium confidence)",
+      "status": "completed"
+    },
+    {
+      "key": "generating",
+      "label": "Generating the final market brief",
+      "description": "Market brief compiled and validated",
+      "status": "completed"
+    }
+  ],
+  "activity_log": [
+    {
+      "timestamp": "17:59:31",
+      "title": "Market brief generated",
+      "detail": "Completed intelligence report for Data Analyst · Bangalore (Medium confidence).",
+      "level": "success"
+    },
+    {
+      "timestamp": "17:59:30",
+      "title": "Market data analysis completed",
+      "detail": "Processed 46 postings (45 employers, 58.7% salary disclosure).",
+      "level": "info"
+    },
+    {
+      "timestamp": "17:59:30",
+      "title": "Deduplication completed",
+      "detail": "Retained 46 relevant unique postings; removed 4 duplicate entries.",
+      "level": "info"
+    },
+    {
+      "timestamp": "17:59:30",
+      "title": "Job postings retrieved",
+      "detail": "Fetched 50 postings across 1 Adzuna API page(s) (Attempt 1 of 3).",
+      "level": "info"
+    },
+    {
+      "timestamp": "17:59:27",
+      "title": "Search plan generated",
+      "detail": "Planned primary query \"Data Analyst\" in \"Bangalore\" (2 fallback tiers).",
+      "level": "info"
+    },
+    {
+      "timestamp": "17:59:27",
+      "title": "Hiring brief validated",
+      "detail": "Request is sufficiently specific; proceeding directly to search planning.",
+      "level": "success"
+    },
+    {
+      "timestamp": "17:59:26",
+      "title": "Hiring request received",
+      "detail": "Evaluating Data Analyst in Bangalore (Mid-Level, INR).",
+      "level": "info"
+    }
+  ],
+  "clarification": null,
+  "report_id": "rep_4d8cff3a17",
+  "error": null,
+  "created_at": "2026-12-13T12:29:26.269525+00:00",
+  "updated_at": "2026-12-13T12:29:31.134763+00:00"
+}
